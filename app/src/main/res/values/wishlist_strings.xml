@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wishlist_search">what do you search for?</string>
+    <string name="wishlist_cart">Cart</string>
+    <string name="wishlist_remove">Remove from wishlist</string>
+    <string name="wishlist_add_to_cart">Add to Cart</string>
+    <string name="wishlist_added_to_cart">Added to cart</string>
+    <string name="wishlist_removed">Removed from wishlist</string>
+    <string name="wishlist_empty">No products found</string>
+    <string name="wishlist_retry">Retry</string>
+    <string name="wishlist_login">Log in</string>
+    <string name="wishlist_no_internet">Check your internet connection</string>
+    <string name="wishlist_timeout">The server took too long to respond</string>
+    <string name="wishlist_unauthorized">Your session expired, please log in again</string>
+    <string name="wishlist_server_error">Server error, please try again</string>
+    <string name="wishlist_unknown_error">Something went wrong</string>
+</resources>
